@@ -1,0 +1,29 @@
+{
+    "name": "dan/phpii",
+    "version": "0.0.1",
+    "autoload": {
+        "psr-4": {
+            "PHPII\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Denis",
+            "email": "www.denis-lopatin@yandex.ru"
+        }
+    ],
+    "require": {
+        "php": "^8.5.0"
+    },
+    "config": {
+        "platform": {
+            "php": "8.5.0"
+        },
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "require-dev": {
+        "pestphp/pest": "^5.4"
+    }
+}
