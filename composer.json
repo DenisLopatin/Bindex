@@ -1,9 +1,9 @@
 {
-    "name": "dan/phpii",
+    "name": "dan/bindex",
     "version": "0.0.1",
     "autoload": {
         "psr-4": {
-            "PHPII\\": "src/"
+            "Bindex\\Linguistics\\": "app/Linguistics/src"
         }
     },
     "authors": [
