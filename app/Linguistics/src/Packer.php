@@ -4,8 +4,8 @@ namespace Bindex\Linguistics;
 
 final class Packer
 {
-    public function pack(string $words, $separator = " "): array
+    public function pack(string $text): array
     {
-        return explode($separator, $words);
+        return [...array_filter(explode(" ", $text), fn(string $word) => !empty($word))];
     }
 }
