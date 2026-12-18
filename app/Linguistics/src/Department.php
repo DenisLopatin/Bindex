@@ -2,7 +2,7 @@
 
 namespace Bindex\Linguistics;
 
-readonly class Department implements Philologist
+final readonly class Department implements Philologist
 {
     public function __construct(private Packer $packer, private Corrector $corrector, private Normalizer $normalizer, private Journal $journal)
     {
