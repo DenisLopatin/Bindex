@@ -1,5 +1,7 @@
 <?php
 
+namespace Bindex\Keyboard;
+
 final class Keyboard
 {
     /** @var Array<Specification> $keyboards */

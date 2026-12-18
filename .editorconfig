@@ -1,0 +1,6 @@
+[*]
+tab_width = 4
+insert_final_newline = true
+
+[app/Document/tests/Integration/tag-stripper-expected]
+insert_final_newline = false

@@ -3,6 +3,8 @@
     "version": "0.0.1",
     "autoload": {
         "psr-4": {
+            "Bindex\\Document\\": "app/Document/src",
+            "Bindex\\Keyboard\\": "app/Keyboard/src",
             "Bindex\\Linguistics\\": "app/Linguistics/src"
         }
     },
